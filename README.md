@@ -66,7 +66,7 @@ If you wanna contact me or just wanna have a talk or a question from a Project I
 
 #### :chocolate_bar: Latest releases I've contributed to
 
-- [spryker/docker-sdk](https://github.com/spryker/docker-sdk) ([1.84.0](https://github.com/spryker/docker-sdk/releases/tag/1.84.0), 1 day ago) - Spryker Commerce OS - Docker SDK
+- [spryker/docker-sdk](https://github.com/spryker/docker-sdk) ([1.84.0](https://github.com/spryker/docker-sdk/releases/tag/1.84.0), 2 days ago) - Spryker Commerce OS - Docker SDK
 - [Gaming-Configs-Overdrive/Subnautica](https://github.com/Gaming-Configs-Overdrive/Subnautica) ([v2.1.0](https://github.com/Gaming-Configs-Overdrive/Subnautica/releases/tag/v2.1.0), 2 weeks ago) - Configs and mod packs for Subnautica.
 - [Gaming-Configs-Overdrive/Satisfactory](https://github.com/Gaming-Configs-Overdrive/Satisfactory) ([v2.1.0](https://github.com/Gaming-Configs-Overdrive/Satisfactory/releases/tag/v2.1.0), 2 weeks ago) - Configs and mod packs for Satisfactory.
 - [Gaming-Configs-Overdrive/Warhammer-40000-Darktide](https://github.com/Gaming-Configs-Overdrive/Warhammer-40000-Darktide) ([v2.1.0](https://github.com/Gaming-Configs-Overdrive/Warhammer-40000-Darktide/releases/tag/v2.1.0), 2 weeks ago) - Configs and mod packs for Warhammer 40,000: Darktide.
@@ -81,7 +81,7 @@ If you wanna contact me or just wanna have a talk or a question from a Project I
 - [♻️ refactor(build): migrate to modern skeleton and gco-install](https://github.com/Gaming-Configs-Overdrive/Apex-Legends/pull/1) on [Gaming-Configs-Overdrive/Apex-Legends](https://github.com/Gaming-Configs-Overdrive/Apex-Legends) (4 weeks ago)
 - [♻️ refactor(build): modern skeleton with game.yml, node build and org workflows](https://github.com/Gaming-Configs-Overdrive/game-config-skeleton/pull/1) on [Gaming-Configs-Overdrive/game-config-skeleton](https://github.com/Gaming-Configs-Overdrive/game-config-skeleton) (4 weeks ago)
 - [👷 ci(workflows): add reusable game workflows](https://github.com/Gaming-Configs-Overdrive/.github/pull/1) on [Gaming-Configs-Overdrive/.github](https://github.com/Gaming-Configs-Overdrive/.github) (4 weeks ago)
-- [Add bash scripts for macOS/Linux compatibility](https://github.com/mkennten/copilot-cli-workshop/pull/1) on [mkennten/copilot-cli-workshop](https://github.com/mkennten/copilot-cli-workshop) (4 weeks ago)
+- [Add bash scripts for macOS/Linux compatibility](https://github.com/mkennten/copilot-cli-workshop/pull/1) on [mkennten/copilot-cli-workshop](https://github.com/mkennten/copilot-cli-workshop) (1 month ago)
 - [Ensure Mutagen waits for the CLI container during docker/sdk up with Tideways](https://github.com/spryker/docker-sdk/pull/628) on [spryker/docker-sdk](https://github.com/spryker/docker-sdk) (6 months ago)
 - [Feature/adding OpenAI provider and some refactoring](https://github.com/doen1el/instagram-to-tandoor/pull/19) on [doen1el/instagram-to-tandoor](https://github.com/doen1el/instagram-to-tandoor) (1 year ago)
 - [Rewriting the whole providing for non technical user &#43; cleanup configs](https://github.com/Natram1zh/Apex-Legends-Config/pull/2) on [Natram1zh/Apex-Legends-Config](https://github.com/Natram1zh/Apex-Legends-Config) (2 years ago)
