@@ -66,7 +66,7 @@ If you wanna contact me or just wanna have a talk or a question from a Project I
 
 #### :chocolate_bar: Latest releases I've contributed to
 
-- [spryker/docker-sdk](https://github.com/spryker/docker-sdk) ([1.84.0](https://github.com/spryker/docker-sdk/releases/tag/1.84.0), 5 days ago) - Spryker Commerce OS - Docker SDK
+- [spryker/docker-sdk](https://github.com/spryker/docker-sdk) ([1.84.0](https://github.com/spryker/docker-sdk/releases/tag/1.84.0), 6 days ago) - Spryker Commerce OS - Docker SDK
 - [Gaming-Configs-Overdrive/Subnautica](https://github.com/Gaming-Configs-Overdrive/Subnautica) ([v2.1.0](https://github.com/Gaming-Configs-Overdrive/Subnautica/releases/tag/v2.1.0), 2 weeks ago) - Configs and mod packs for Subnautica.
 - [Gaming-Configs-Overdrive/Satisfactory](https://github.com/Gaming-Configs-Overdrive/Satisfactory) ([v2.1.0](https://github.com/Gaming-Configs-Overdrive/Satisfactory/releases/tag/v2.1.0), 2 weeks ago) - Configs and mod packs for Satisfactory.
 - [Gaming-Configs-Overdrive/Warhammer-40000-Darktide](https://github.com/Gaming-Configs-Overdrive/Warhammer-40000-Darktide) ([v2.1.0](https://github.com/Gaming-Configs-Overdrive/Warhammer-40000-Darktide/releases/tag/v2.1.0), 2 weeks ago) - Configs and mod packs for Warhammer 40,000: Darktide.
